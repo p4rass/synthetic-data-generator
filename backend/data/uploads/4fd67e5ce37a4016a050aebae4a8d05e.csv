@@ -1,0 +1,5 @@
+name,email,age,segment,signup_date,active
+Alice,a@example.com,34,A,2024-01-01,true
+Bob,b@example.com,41,B,2024-01-02,false
+Cara,c@example.com,29,A,2024-01-03,true
+Dev,d@example.com,52,C,2024-01-04,true
